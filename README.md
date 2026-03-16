@@ -1,2 +1,0 @@
-# ReactNativeApps-A
-Alan R 
